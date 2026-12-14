@@ -91,6 +91,27 @@ The system uses a **Raspberry Pi 5 and OpenCV** to detect, classify, and locate 
 
 ---
 
+### 🎛️ Furuta Pendulum — Modeling, PID, LQR & Swing-Up Control
+
+A control systems project involving the mathematical modeling, simulation, and experimental stabilization of a rotary inverted pendulum on the **Quanser QUBE-Servo 3**.
+
+The project involved:
+
+* Nonlinear modeling using the Euler–Lagrange method.
+* Linearization and state-space representation.
+* Dual-loop PID controller design.
+* Optimal control using LQR.
+* Energy-based swing-up and automatic stabilization.
+* Simulation, hardware implementation, and disturbance rejection analysis.
+
+The controllers were validated in MATLAB/Simulink and on physical hardware, with LQR demonstrating improved simulated settling time and disturbance rejection.
+
+**Technologies:** MATLAB · Simulink · PID · LQR · State-Space Modeling · Nonlinear Control · Quanser QUBE-Servo 3
+
+**[View Full Project, MATLAB Files & Hardware Demonstrations](https://github.com/gabrielmouannes/furuta-pendulum-control)**
+
+---
+
 ### 🏫 Smart Classroom Attendance System
 
 A hardware-based attendance system developed for **Logic Design Lab** using discrete digital logic.
