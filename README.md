@@ -89,6 +89,9 @@ The system uses a **Raspberry Pi 5 and OpenCV** to detect, classify, and locate 
 
 **Technologies:** Python · OpenCV · NumPy · Raspberry Pi 5 · GPIO · PWM · SolidWorks · 3D Printing
 
+**[View Full Project, Source Code & Hardware Demonstration](https://github.com/gabrielmouannes/Computer-Vision-Based-Robotic-Arm-and-Conveyor-Sorting-System)**
+
+
 ---
 
 ### 🎛️ Furuta Pendulum — Modeling, PID, LQR & Swing-Up Control
