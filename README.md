@@ -109,6 +109,12 @@ The project involved:
 
 The controllers were validated in MATLAB/Simulink and on physical hardware, with LQR demonstrating improved simulated settling time and disturbance rejection.
 
+
+<p align="center">
+  <img src="furuta-swing-up.gif" width="350" alt="Furuta Pendulum Swing-Up and Stabilization">
+</p>
+
+
 **Technologies:** MATLAB · Simulink · PID · LQR · State-Space Modeling · Nonlinear Control · Quanser QUBE-Servo 3
 
 **[View Full Project, MATLAB Files & Hardware Demonstrations](https://github.com/gabrielmouannes/furuta-pendulum-control)**
