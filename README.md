@@ -66,19 +66,28 @@ I particularly enjoy projects where different engineering disciplines come toget
 
 ## 📂 Featured Projects
 
-### 🤖 Robotic Arm & Conveyor Automation System
 
-A small-scale industrial automation project combining **robotics, computer vision, embedded computing, and mechanical design**.
+### 🤖 Vision-Guided Robotic Arm & Conveyor Sorting System
 
-The system uses a **Raspberry Pi and OpenCV** to identify products moving through a conveyor system and sort them into designated locations using a robotic arm.
+An autonomous industrial automation prototype integrating **robotics, computer vision, embedded systems, and mechanical design**.
 
-**Focus areas:**
+The system uses a **Raspberry Pi 5 and OpenCV** to detect, classify, and locate objects on a moving conveyor. A servo-driven robotic arm automatically picks and sorts them according to their color.
 
-* Computer vision
-* Object detection and classification
-* Robotic arm control
-* Mechanical CAD design
-* Automation and system integration
+<p align="center">
+  <img src="robotic-sorting-demo.gif" width="650" alt="Robotic sorting system demonstration">
+</p>
+
+**Key features:**
+
+* Real-time object detection using HSV segmentation, contour filtering, and image moments.
+* Camera-based conveyor positioning without additional proximity sensors.
+* Autonomous robotic pick-and-place.
+* Smooth servo motion using cosine interpolation.
+* Multithreaded synchronization of computer vision, conveyor operation, and robotic arm movements.
+* Custom-designed and 3D-printed mechanical components.
+* Live browser-based camera and computer vision monitoring.
+
+**Technologies:** Python · OpenCV · NumPy · Raspberry Pi 5 · GPIO · PWM · SolidWorks · 3D Printing
 
 ---
 
@@ -151,4 +160,4 @@ I'm always interested in connecting with other students, engineers, developers, 
 
 ⭐ Thanks for visiting my profile!
 
-Feel free to explore my repositories and follow along as I build, learn, and experiment with **mechatronics, robotics, and automation**.
+Feel free to explore my repositories.
